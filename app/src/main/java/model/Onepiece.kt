@@ -1,9 +1,14 @@
 package com.example.onepieceensiklopedia.model
 
-import androidx.annotation.DrawableRes
+import com.google.gson.annotations.SerializedName
 
 data class OnePiece(
+    @SerializedName("title")
     val title: String,
+
+    @SerializedName("description")
     val description: String,
-    @DrawableRes val photo: Int
+
+    @SerializedName("image_url")
+    val imageUrl: String
 )
